@@ -18,7 +18,8 @@ namespace FiscalBr.Test.Sped.Bloco1
             source[1] = "|1900|1|Descrição Complementar|";
             source[2] = "|1910|01012023|31012023|";
             source[3] = "|1920|1000.00|500.00|1500.00|300.00|2000.00|1000.00|500.00|500.00|200.00|3000.00|500.00|50.00|";
-            source[4] = "|1921|COD123|Descrição Complementar do Ajuste|100.00|";
+            // Sem o 0000 a leitura assume o último leiaute; no 021 o 1921 traz o campo 05 (IND_BENEFICIO).
+            source[4] = "|1921|COD123|Descrição Complementar do Ajuste|100.00|0|";
             source[5] = "|1922|123456|1234567890|1|Descrição do Processo|Texto Complementar do Ajuste|";
             source[6] = "|1923|FornecedorA|01|123|001|987654321|01012023|Item001|100.00|";
 

@@ -1809,6 +1809,23 @@ namespace FiscalBr.EFDFiscal
             [SpedCampos(4, "VL_AJ_APUR", "N", 0, 2, true, 4)]
             public decimal VlAjApur { get; set; }
 
+            /// <summary>
+            ///     Indicador de ajuste que compõe o cálculo da repercussão econômica dos benefícios onerosos
+            ///     de ICMS para fins de compensação pelo fundo previsto nos arts. 384 a 405 da Lei
+            ///     Complementar n° 214/2025 (leiaute 021, a partir de 01/01/2027).
+            /// </summary>
+            /// <remarks>
+            ///     0 - Não compõe o cálculo (ajuste sem repercussão econômica ou não relacionado a benefícios fiscais onerosos)
+            ///     1 - Compõe o cálculo da repercussão econômica prevista na alínea "a" do inciso V do art. 385 da LC 214/2025
+            ///     2 - Compõe o cálculo da repercussão econômica prevista na alínea "b" do inciso V do art. 385 da LC 214/2025
+            ///     3 - Compõe o cálculo da repercussão econômica prevista na alínea "c" do inciso V do art. 385 da LC 214/2025
+            ///     9 - Compõe o cálculo de repercussão econômica não prevista nas alíneas "a", "b" ou "c"
+            ///     <para />
+            ///     Campo obrigatório: nulo é acusado como erro na escrita.
+            /// </remarks>
+            [SpedCampos(5, "IND_BENEFICIO", "N", 1, 0, true, 21)]
+            public int? IndBeneficio { get; set; }
+
             public List<Registro1922> Reg1922s { get; set; }
             public List<Registro1923> Reg1923s { get; set; }
         }
